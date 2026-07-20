@@ -1,0 +1,110 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card. </
+    */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+h3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.avatar {
+    width: 150px;
+}
+
+.img-hover {
+    width: 150px;
+}
+
+.img-container {
+    width: 300px;
+    height: 200px;
+    overflow: hidden;
+}
+
+.img-container img {
+    display: block;
+    position: absolute;
+    width: 150px;
+    margin-top: 35px;
+    transition: opacity 1.5s ease;
+}
+
+
+.card {
+    opacity: 0;
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #dda15e;
+    color: #2b2839;
+    border-left: 10px solid #606c38;
+    border-right: 10px solid #606c38;
+    border-top: 10px solid #283618;
+    border-bottom: 10px solid #283618;
+    border-radius: 20px;
+    box-shadow: 20px 20px;
+    transition: all 1.5s ease;
+    animation-name: myAnimation;
+    animation-duration: 10s;
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card. </ 
+     */
+}
+
+@keyframes myAnimation {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+
+
+
+
+
+/*
+Card Hovers
+*/
+.card .img-hover {
+    opacity: 0;
+}
+
+
+.card:hover {
+    background-color: green;
+}
+
+.card:hover .img-hover {
+    opacity: 1;
+}
+
+.card:hover .avatar {
+    opacity: 0;
+}
+
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s) - </
+- add border radius - </
+- shuffle the layout </
+- shadows        🤯 </
+- hover effects  🤯🤯 - </
+- animations     🤯🤯🤯 - </
+*/
+
